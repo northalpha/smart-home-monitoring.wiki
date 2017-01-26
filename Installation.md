@@ -13,9 +13,9 @@ Now do a snmpwalk against your snmp enabled device (i my case the Ubiquiti Edger
 
 You should see now a ton of information getting displayed!
 
-# Installation of latest influx Debian packages from https://www.influxdata.com/downloads/
+## Installation of latest influx Debian packages from https://www.influxdata.com/downloads/
 
-## InfluxDB
+### InfluxDB
 
 First we start with the influxDB itself
 
@@ -41,7 +41,7 @@ After that start the DB with:
 
 You can connect to http://ip_of_home_server:8083/ for a simple Web UI to InfluxDB
 
-## Telegraf
+### Telegraf
 
 `wget https://dl.influxdata.com/telegraf/releases/telegraf_1.2.0_amd64.deb`  
 
@@ -49,7 +49,7 @@ You can connect to http://ip_of_home_server:8083/ for a simple Web UI to InfluxD
 
 Now copy my /etc/telegraf/telegraf.conf file. I copied some portion out of the internet and some simplified configs. This is known working for me. Please also see https://www.dev-eth0.de/blog/2016/12/06/grafana_snmp.html for more and excellent information about every piece in the SNMP part of the telegraf config.
 
-## Grafana
+### Grafana
 
 Download latest release from http://grafana.org/download/ (in time of writing 4.1.1)
 
